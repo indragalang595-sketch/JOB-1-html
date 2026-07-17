@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JOB 1 dashboard — SensorIQ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<canvas id="particle-canvas"></canvas>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<div class="dash-wrapper">
+
+  <!-- ================= SIDEBAR ================= -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="logo-icon">⚡</div>
+      <span>SensorIQ</span>
+    </div>
+
+    <ul class="sidebar-menu">
+      <li><a href="#" class="active"><span class="ic">📊</span> Dashboard</a></li>
+      <li><a href="#sensor-section"><span class="ic">🌡️</span> Sensor Monitoring</a></li>
+      <li><a href="#actuator-section"><span class="ic">🎛️</span> Kontrol Aktuator</a></li>
+      <li><a href="#log-section"><span class="ic">📜</span> Log Aktivitas</a></li>
+      <li><a href="#"><span class="ic">⚙️</span> Pengaturan</a></li>
+    </ul>
+
+    <div class="sidebar-bottom">
+      <div class="sidebar-user">
+        <div class="avatar">G</div>
+        <div class="info">
+          <h5>Galang</h5>
+          <p>Administrator</p>
+        </div>
+      </div>
+      <a href="index.html" class="logout-link"><span class="ic">🚪</span> Keluar</a>
+    </div>
+  </aside>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main class="main-content">
+
+    <div class="topbar">
+      <div style="display:flex;align-items:center;gap:14px;">
+        <div class="mobile-toggle" id="mobileToggle">☰</div>
+        <div class="topbar-title">
+          <h1>Dashboard Monitoring</h1>
+          <p>Selamat datang kembali, pantau sistem Anda secara real-time.</p>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <div class="live-clock">
+          <span class="pulse-dot"></span>
+          <span id="liveClock">09:41:23</span>
+        </div>
+        <div class="notif-bell">
+          🔔
+          <span class="badge">3</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= SENSOR CARDS ================= -->
+    <div class="sensor-grid" id="sensor-section">
+      <div class="sensor-card temp">
+        <div class="sensor-card-header">
+          <div class="sensor-icon-box">🌡️</div>
+          <span class="sensor-status-pill">Normal</span>
+        </div>
+        <h4>Suhu Ruangan</h4>
+        <div class="sensor-value" id="tempValue">28.4<span class="unit">°C</span></div>
+        <div class="sensor-progress">
+          <div class="sensor-progress-bar" id="tempBar" style="width:60%;"></div>
+        </div>
+        <div class="sensor-foot">
+          <span>Min: 18°C</span>
+          <span>Max: 40°C</span>
+        </div>
+      </div>
+
+      <div class="sensor-card humid">
+        <div class="sensor-card-header">
+          <div class="sensor-icon-box">💧</div>
+          <span class="sensor-status-pill">Normal</span>
+        </div>
+        <h4>Kelembaban Udara</h4>
+        <div class="sensor-value" id="humidValue">62<span class="unit">%</span></div>
+        <div class="sensor-progress">
+          <div class="sensor-progress-bar" id="humidBar" style="width:62%;"></div>
+        </div>
+        <div class="sensor-foot">
+          <span>Min: 0%</span>
+          <span>Max: 100%</span>
+        </div>
+      </div>
+
+      <div class="sensor-card light">
+        <div class="sensor-card-header">
+          <div class="sensor-icon-box">☀️</div>
+          <span class="sensor-status-pill">Normal</span>
+        </div>
+        <h4>Intensitas Cahaya</h4>
+        <div class="sensor-value" id="lightValue">540<span class="unit">lux</span></div>
+        <div class="sensor-progress">
+          <div class="sensor-progress-bar" id="lightBar" style="width:54%;"></div>
+        </div>
+        <div class="sensor-foot">
+          <span>Min: 0 lux</span>
+          <span>Max: 1000 lux</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= CHART + ACTUATOR ================= -->
+    <div class="content-grid">
+      <div class="panel">
+        <div class="panel-header">
+          <h3>Grafik Monitoring Real-time</h3>
+          <div class="legend">
+            <span class="legend-item"><span class="legend-dot" style="background:#f97316;"></span>Suhu</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#06b6d4;"></span>Kelembaban</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#facc15;"></span>Cahaya</span>
+          </div>
+        </div>
+        <div class="chart-container">
+          <canvas id="sensorChart"></canvas>
+        </div>
+      </div>
+
+      <div class="panel" id="actuator-section">
+        <div class="panel-header">
+          <h3>Kontrol Aktuator</h3>
+        </div>
+        <div class="actuator-list">
+          <div class="actuator-item on" id="actuator1">
+            <div class="actuator-info">
+              <div class="actuator-icon">🌀</div>
+              <div>
+                <h5>Kipas Pendingin</h5>
+                <p>Status: Menyala</p>
+              </div>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" checked data-target="actuator1" data-name="Kipas Pendingin">
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+
+          <div class="actuator-item" id="actuator2">
+            <div class="actuator-info">
+              <div class="actuator-icon">💦</div>
+              <div>
+                <h5>Pompa Air</h5>
+                <p>Status: Mati</p>
+              </div>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" data-target="actuator2" data-name="Pompa Air">
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+
+          <div class="actuator-item on" id="actuator3">
+            <div class="actuator-info">
+              <div class="actuator-icon">💡</div>
+              <div>
+                <h5>Lampu Otomatis</h5>
+                <p>Status: Menyala</p>
+              </div>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" checked data-target="actuator3" data-name="Lampu Otomatis">
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= ACTIVITY LOG ================= -->
+    <div class="log-panel" id="log-section">
+      <div class="panel-header">
+        <h3>Log Aktivitas Terbaru</h3>
+        <button class="log-badge-new" id="clearLogBtn">Bersihkan Log</button>
+      </div>
+      <div class="log-list" id="logList">
+        <!-- Log items akan ditambahkan otomatis via JavaScript -->
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script src="js/particles.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

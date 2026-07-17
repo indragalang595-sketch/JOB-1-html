@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SensorIQ — Smart Monitoring & Automation Platform</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas id="particle-canvas"></canvas>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="#home" class="logo">
+      <div class="logo-icon">⚡</div>
+      <span>SensorIQ</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Layanan</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-cta">
+      <a href="login.html" class="btn btn-outline">Masuk</a>
+      <a href="dashboard.html" class="btn btn-primary">Dashboard →</a>
+    </div>
+
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO / HEADER ================= -->
+<header class="hero" id="home">
+  <div class="hero-bg-glow"></div>
+  <div class="hero-bg-glow glow-2"></div>
+
+  <div class="hero-container">
+    <div class="hero-text">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Sistem Monitoring Real-time Aktif
+      </div>
+      <h1>JOB 1 Pantau & Kendalikan <span class="grad-text">Setiap Sensor</span> dalam Satu Dashboard</h1>
+      <p class="lead">SensorIQ adalah platform monitoring dan otomasi berbasis IoT yang membantu Anda memantau parameter sensor, mengendalikan aktuator, dan melacak aktivitas sistem secara real-time — kapan saja, di mana saja.</p>
+
+      <div class="hero-actions">
+        <a href="dashboard.html" class="btn btn-primary btn-large">Buka Dashboard 🚀</a>
+        <a href="#about" class="btn btn-outline btn-large">Pelajari Lebih Lanjut</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <h3 data-count="120">0</h3>
+          <p>Sensor Terpasang</p>
+        </div>
+        <div class="stat-item">
+          <h3 data-count="99">0</h3>
+          <p>% Uptime Sistem</p>
+        </div>
+        <div class="stat-item">
+          <h3 data-count="24">0</h3>
+          <p>Jam Monitoring</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="float-card">
+        <div class="float-card-header">
+          <h4>Live Sensor Panel</h4>
+          <div class="live-badge"><span class="dot" style="width:6px;height:6px;background:#4ade80;border-radius:50%;"></span> LIVE</div>
+        </div>
+        <div class="mini-sensor-grid">
+          <div class="mini-sensor">
+            <span class="icon">🌡️</span>
+            <div class="val">28.4°C</div>
+            <div class="lbl">Suhu</div>
+          </div>
+          <div class="mini-sensor">
+            <span class="icon">💧</span>
+            <div class="val">62%</div>
+            <div class="lbl">Kelembaban</div>
+          </div>
+        </div>
+        <div class="mini-wave">
+          <div class="bar" style="animation-delay:0s"></div>
+          <div class="bar" style="animation-delay:.1s"></div>
+          <div class="bar" style="animation-delay:.2s"></div>
+          <div class="bar" style="animation-delay:.3s"></div>
+          <div class="bar" style="animation-delay:.4s"></div>
+          <div class="bar" style="animation-delay:.5s"></div>
+          <div class="bar" style="animation-delay:.6s"></div>
+          <div class="bar" style="animation-delay:.7s"></div>
+        </div>
+      </div>
+
+      <div class="float-badge b1">
+        <span style="font-size:1.4rem;">🔔</span>
+        <div>
+          <div style="font-size:0.8rem;color:#94a3b8;">Notifikasi</div>
+          <div>Sensor Normal</div>
+        </div>
+      </div>
+
+      <div class="float-badge b2">
+        <span style="font-size:1.4rem;">⚙️</span>
+        <div>
+          <div style="font-size:0.8rem;color:#94a3b8;">Aktuator</div>
+          <div>3/3 Online</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= ABOUT ================= -->
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-card-main">
+          <span class="big-icon">🛰️</span>
+          <h3>Teknologi Monitoring Terintegrasi</h3>
+          <p>Menggabungkan sensor IoT, sistem kendali otomatis, dan visualisasi data dalam satu ekosistem yang mudah digunakan.</p>
+        </div>
+      </div>
+
+      <div class="about-content reveal">
+        <span class="section-tag">Tentang Kami</span>
+        <h2 style="font-size:2.4rem;font-weight:800;margin-bottom:20px;line-height:1.25;">Solusi Monitoring Pintar untuk Kebutuhan Industri Modern</h2>
+        <p style="color:var(--gray);line-height:1.8;margin-bottom:36px;">Kami membangun SensorIQ untuk menjembatani kebutuhan monitoring sensor fisik dengan kemudahan akses digital. Setiap data yang masuk diproses secara real-time dan disajikan dalam tampilan yang informatif serta mudah dipahami.</p>
+
+        <div class="about-features">
+          <div class="feature-row">
+            <div class="feature-icon-box">📡</div>
+            <div>
+              <h4>Monitoring Real-time</h4>
+              <p>Pantau parameter sensor secara langsung tanpa delay, lengkap dengan riwayat data historis.</p>
+            </div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-icon-box">🎛️</div>
+            <div>
+              <h4>Kontrol Aktuator Jarak Jauh</h4>
+              <p>Kendalikan perangkat aktuator langsung dari dashboard dengan satu sentuhan, di mana saja.</p>
+            </div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-icon-box">🔐</div>
+            <div>
+              <h4>Keamanan Data Terjamin</h4>
+              <p>Sistem login aman dan log aktivitas tercatat otomatis untuk transparansi penuh.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Layanan Kami</span>
+      <h2>Fitur Unggulan Platform</h2>
+      <p>Berbagai fitur yang dirancang untuk mempermudah proses monitoring dan kendali sistem Anda.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">📊</div>
+        <h3>Dashboard Interaktif</h3>
+        <p>Visualisasi data sensor dalam grafik dan kartu yang mudah dibaca serta diperbarui secara otomatis.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🌡️</div>
+        <h3>Multi-Sensor Support</h3>
+        <p>Mendukung berbagai jenis sensor seperti suhu, kelembaban, dan cahaya dalam satu sistem terpadu.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🕹️</div>
+        <h3>Kendali Aktuator</h3>
+        <p>Nyalakan atau matikan aktuator seperti pompa, kipas, dan lampu langsung dari dashboard.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">📜</div>
+        <h3>Log Aktivitas</h3>
+        <p>Setiap perubahan status dan aktivitas pengguna tercatat otomatis dalam log sistem.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🔒</div>
+        <h3>Autentikasi Aman</h3>
+        <p>Sistem login sederhana namun aman untuk melindungi akses ke dashboard monitoring.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">📱</div>
+        <h3>Responsif di Semua Perangkat</h3>
+        <p>Akses dashboard dengan nyaman dari desktop, tablet, maupun smartphone Anda.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA BANNER ================= -->
+<section style="padding-top:0;padding-bottom:0;">
+  <div class="cta-banner reveal">
+    <h2>Siap Mulai Memonitor Sistem Anda?</h2>
+    <p>Akses dashboard sekarang dan rasakan kemudahan monitoring real-time.</p>
+    <a href="dashboard.html" class="btn btn-white btn-large">Buka Dashboard Sekarang →</a>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Hubungi Kami</span>
+      <h2>Ada Pertanyaan? Mari Diskusi</h2>
+      <p>Tim kami siap membantu menjawab pertanyaan seputar sistem monitoring dan implementasinya.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info-card reveal">
+        <h3>Informasi Kontak</h3>
+        <div class="contact-info-item">
+          <div class="ic">📍</div>
+          <div>
+            <h5>Alamat</h5>
+            <p>Jl. Maeo jenar, Kroya</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ic">📧</div>
+          <div>
+            <h5>Email</h5>
+            <p>indragalang595@gmail.com</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ic">📞</div>
+          <div>
+            <h5>Telepon</h5>
+            <p>0858-6876-4823</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ic">🕒</div>
+          <div>
+            <h5>Jam Operasional</h5>
+            <p>Senin – Jumat, 08:00 – 17:00 WIB</p>
+          </div>
+        </div>
+
+        <div class="social-row">
+          <a href="#">📘</a>
+          <a href="#">📷</a>
+          <a href="#">🐦</a>
+          <a href="#">💼</a>
+        </div>
+      </div>
+
+      <div class="contact-form-card reveal">
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nama Lengkap</label>
+              <input type="text" placeholder="Masukkan nama Anda" required>
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="nama@email.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subjek</label>
+            <input type="text" placeholder="Topik pesan Anda" required>
+          </div>
+          <div class="form-group">
+            <label>Pesan</label>
+            <textarea placeholder="Tulis pesan Anda di sini..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary submit-btn">Kirim Pesan ✈️</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="logo">
+        <div class="logo-icon">⚡</div>
+        <span>SensorIQ</span>
+      </a>
+      <p>Platform monitoring dan otomasi sensor berbasis IoT yang dirancang untuk kemudahan pengawasan sistem secara real-time.</p>
+      <div class="social-row">
+        <a href="#">📘</a>
+        <a href="#">📷</a>
+        <a href="#">🐦</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navigasi</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Layanan</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Akses</h4>
+      <ul>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="#">Kebijakan Privasi</a></li>
+        <li><a href="#">Syarat & Ketentuan</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 SensorIQ. Seluruh hak cipta dilindungi.</p>
+    <div>
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/particles.js"></script>
+</body>
+</html>
